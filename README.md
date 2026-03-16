@@ -1,16 +1,23 @@
-# financce
+# Finance E-Commerce App (UI)
 
-A new Flutter project.
+This project is a modern **Finance and E-Commerce mobile application UI** built using **Flutter**.  
+The application focuses on creating a clean, simple, and user-friendly interface for financial management and online shopping features.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Modern and responsive UI design
+- Finance dashboard interface
+- Product browsing screens
+- Transaction and payment screens
+- Clean and minimal user experience
+- Built with Flutter for cross-platform support
 
-A few resources to get you started if this is your first Flutter project:
+## Purpose
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project is designed as a **UI demonstration** to showcase modern mobile app design for finance and e-commerce applications.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
