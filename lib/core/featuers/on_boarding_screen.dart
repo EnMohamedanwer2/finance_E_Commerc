@@ -23,7 +23,8 @@ class OnBoardingScreen extends StatelessWidget {
           SizedBox(height: 20.h),
           PrimaryButtonWidget(
             onpressed: () {
-                            GoRouter.of(context).pushNamed(AppRoutes.MainScreen);
+
+              GoRouter.of(context).pushNamed(AppRoutes.MainScreen);
             },
             width: 331.h,
             height: 56.w,

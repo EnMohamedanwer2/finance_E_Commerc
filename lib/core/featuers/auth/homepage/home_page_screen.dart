@@ -5,21 +5,12 @@ import 'package:financce/core/styling/widgets/top_profile_notifications.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class HomePageScreen extends StatefulWidget {
+class HomePageScreen extends StatelessWidget {
 
 
   const HomePageScreen({ 
     super.key, 
   });
-
-  @override
-  State<HomePageScreen> createState() => _HomePageScreenState();
-}
-
-class _HomePageScreenState extends State<HomePageScreen> {
-  IconData? get iconData => null;
-
-
 
   @override
   Widget build(BuildContext context) {
@@ -81,8 +72,8 @@ class _HomePageScreenState extends State<HomePageScreen> {
                       children: [
                         SizedBox(height: 10.h,),
                         Container(
-                          width: 55.w,
-                          height: 55.w,
+                          width: 48.w,
+                          height: 48.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
                             color: Colors.white,
